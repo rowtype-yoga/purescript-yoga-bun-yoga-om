@@ -1,12 +1,15 @@
 {
   "name": "purescript-yoga-bun-yoga-om",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Om-wrapped Bun Yoga operations",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rowtype-yoga/purescript-yoga-backend-stack.git",
-    "directory": "packages/yoga-bun-yoga-om"
+    "url": "https://github.com/rowtype-yoga/purescript-yoga-bun-yoga-om.git"
   },
-  "keywords": ["purescript", "ffi", "bindings", "yoga"]
+  "keywords": ["purescript", "ffi", "bindings", "yoga", "bun", "om"],
+  "devDependencies": {
+    "purescript": "^0.15.15",
+    "spago": "1.0.3"
+  }
 }
