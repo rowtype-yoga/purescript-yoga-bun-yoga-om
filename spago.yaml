@@ -9,7 +9,7 @@ package:
       githubOwner: rowtype-yoga
       githubRepo: purescript-yoga-bun-yoga-om
   dependencies:
-    - yoga-bun-yoga: "*"
+    - yoga-bun-yoga: ">=0.1.0 <1.0.0"
     - yoga-om: ">=1.2.2 <2.0.0"
     - yoga-om-layer: ">=1.0.4 <2.0.0"
     - aff: ">=7.0.0 <8.0.0"
